@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>안쌤의 친절한 화학·물리 대회 교실</title>
+<meta name="description" content="화학 일반·심화, 물리 초급·중급. 기출 35회분과 예상 모의고사 16회, 맞춤 유사문제까지 영상과 카드뉴스로 만나세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="안쌤의 친절한 화학·물리 대회 교실">
+<meta property="og:description" content="기출 35회분과 예상 모의고사 16회부터 누적 약점 진단까지. 영상 3편과 카드뉴스 5장">
+<meta property="og:image" content="https://docssam1.github.io/anssaem-science-film/wide.jpg">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='12' r='10' fill='%236637dd'/%3E%3Ccircle cx='9' cy='28' r='8' fill='%23ed285a'/%3E%3Ccircle cx='31' cy='28' r='8' fill='%233c56ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div>
+<svg width="31" height="32" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 31L20 10L33 31" stroke="#6833df" fill="none" stroke-width="6"/><circle cx="20" cy="11" r="10" fill="#6833df"/><circle cx="8" cy="29" r="8" fill="#ed285a"/><circle cx="32" cy="29" r="8" fill="#3c56ff"/></svg>
+<h1>안쌤의 친절한 화학·물리 대회 교실</h1>
+<button type="button" id="share" aria-label="현재 화면 공유" title="현재 화면 공유"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.95" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v10a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V10h-2"/></svg></button>
+</div></header>
+<main>
+<nav aria-label="소개 자료">
+<a href="?view=video" id="videosLink" aria-current="page">영상 <small>3편</small></a>
+<a href="?view=cards" id="cardsLink">카드뉴스 <small>5장</small></a>
+</nav>
+<section id="videos" aria-label="대회 소개 영상">
+<div id="stage">
+<video id="film" playsinline controls preload="none" poster="cover.jpg" src="reel.mp4" aria-label="15초 릴스"><track src="quick.vtt" kind="captions" srclang="ko" label="한국어"></video>
+<button id="play" hidden aria-label="영상 재생"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M9 6q0-3 3-1.5l15 9q3 2 0 4l-15 9Q9 28 9 25Z" fill="currentColor"/></svg></button>
+</div>
+<div id="formats" aria-label="영상 선택" role="group">
+<a href="?view=reel" data-key="reel">15초 릴스</a>
+<a href="?view=portrait" data-key="portrait">41초 세로</a>
+<a href="?view=wide" data-key="wide">41초 가로</a>
+</div>
+<a class="download" id="direct" href="reel.mp4" download>영상 저장 ↓</a>
+</section>
+<section id="cards" hidden aria-label="카드뉴스">
+<div id="deck" tabindex="0" aria-label="카드뉴스 다섯 장" role="group">
+<picture><source srcset="cards/1.webp" type="image/webp"><img width="1080" height="1350" alt="화학대회 일반·심화와 물리대회 초급·중급, 기출 35회분과 예상 모의고사 16회" src="cards/1.png"></picture>
+<picture><source srcset="cards/2.webp" type="image/webp"><img width="1080" height="1350" alt="화학 기출 23회분과 물리 기출 12회분" src="cards/2.png"></picture>
+<picture><source srcset="cards/3.webp" type="image/webp"><img width="1080" height="1350" alt="손글씨 풀이와 움직이는 3D로 개념 이해하기" src="cards/3.png"></picture>
+<picture><source srcset="cards/4.webp" type="image/webp"><img width="1080" height="1350" alt="네 과정에 각각 네 회씩, 예상 모의고사 16회" src="cards/4.png"></picture>
+<picture><source srcset="cards/5.webp" type="image/webp"><img width="1080" height="1350" alt="영역과 사고 과정별로 반복된 약점을 확인하고 맞춤 유사시험지에 도전하기" src="cards/5.png"></picture>
+</div>
+<div class="step"><button id="prev" aria-label="이전 카드" disabled>←</button><output id="count" aria-live="polite">1 / 5</output><button id="next" aria-label="다음 카드">→</button></div>
+<div class="saves"><a class="download" id="single" href="cards/1.png" download>이 카드 저장 ↓</a><a class="download" href="cards.zip" download>5장 모두 저장 ↓</a></div>
+</section>
+<noscript><a href="portrait.mp4">41초 세로</a> · <a href="wide.mp4">41초 가로</a> · <a href="cards.zip">카드 5장</a></noscript>
+</main>
+<footer>
+<div><a href="https://docssam1.github.io/anssaem-chemistry/">화학 일반·심화 ↗</a><a href="https://docssam1.github.io/anssaem-physics-beginner/">물리 초급 ↗</a><a href="https://docssam1.github.io/anssaem-physics-intermediate/">물리 중급 ↗</a></div>
+<p>안쌤의 동의를 받은 합성 음성과 예시 답안을 사용했습니다.</p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="viewer.js"></script>
+</body></html>
