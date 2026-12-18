@@ -46,10 +46,13 @@ function changeVideo(next){
 }
 function show(){
   const view=new URLSearchParams(location.search).get('view');
-  const isCard=view==='cards';
+  const isArt=view==='poster';
+  const isCard=!isArt&&view!=='video'&&!links.some(a=>a.dataset.key===view);
+  el('art').hidden=!isArt;setCurrent(el('artLink'),isArt);
   el('cards').hidden=!isCard;
-  el('videos').hidden=isCard;
-  setCurrent(el('cardsLink'),isCard);setCurrent(el('videosLink'),!isCard);
+  el('videos').hidden=isCard||isArt;
+  setCurrent(el('cardsLink'),isCard);setCurrent(el('videosLink'),!isCard&&!isArt);
+  if(isArt){video.pause();return}
   if(isCard){
     video.pause();markCard(cardNo());jump(number,false);
   }else changeVideo(links.some(a=>a.dataset.key===view)?view:key||initial);

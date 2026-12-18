@@ -12,7 +12,7 @@
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='12' r='10' fill='%236637dd'/%3E%3Ccircle cx='9' cy='28' r='8' fill='%23ed285a'/%3E%3Ccircle cx='31' cy='28' r='8' fill='%233c56ff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=25">
 </head>
 <body>
 <header><div>
@@ -22,10 +22,11 @@
 </div></header>
 <main>
 <nav aria-label="소개 자료">
-<a href="?view=video" id="videosLink" aria-current="page">영상 <small>3편</small></a>
-<a href="?view=cards" id="cardsLink">카드뉴스 <small>5장</small></a>
+<a href="?view=cards" id="cardsLink" aria-current="page">카드뉴스 <small>5장</small></a>
+<a href="?view=video" id="videosLink">영상 <small>3편</small></a>
+<a href="?view=poster" id="artLink">포스터·배너</a>
 </nav>
-<section id="videos" aria-label="대회 소개 영상">
+<section id="videos" hidden aria-label="대회 소개 영상">
 <div id="stage">
 <video id="film" playsinline controls preload="none" poster="cover.jpg" src="reel.mp4" aria-label="15초 릴스"><track src="quick.vtt" kind="captions" srclang="ko" label="한국어"></video>
 <button id="play" hidden aria-label="영상 재생"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M9 6q0-3 3-1.5l15 9q3 2 0 4l-15 9Q9 28 9 25Z" fill="currentColor"/></svg></button>
@@ -37,7 +38,7 @@
 </div>
 <a class="download" id="direct" href="reel.mp4" download>영상 저장 ↓</a>
 </section>
-<section id="cards" hidden aria-label="카드뉴스">
+<section id="cards" aria-label="카드뉴스">
 <div id="deck" tabindex="0" aria-label="카드뉴스 다섯 장" role="group">
 <picture><source srcset="cards/1.webp" type="image/webp"><img width="1080" height="1350" alt="화학대회 일반·심화와 물리대회 초급·중급, 기출 35회분과 예상 모의고사 16회" src="cards/1.png"></picture>
 <picture><source srcset="cards/2.webp" type="image/webp"><img width="1080" height="1350" alt="화학 기출 23회분과 물리 기출 12회분" src="cards/2.png"></picture>
@@ -48,11 +49,22 @@
 <div class="step"><button id="prev" aria-label="이전 카드" disabled>←</button><output id="count" aria-live="polite">1 / 5</output><button id="next" aria-label="다음 카드">→</button></div>
 <div class="saves"><a class="download" id="single" href="cards/1.png" download>이 카드 저장 ↓</a><a class="download" href="cards.zip" download>5장 모두 저장 ↓</a></div>
 </section>
-<noscript><a href="portrait.mp4">41초 세로</a> · <a href="wide.mp4">41초 가로</a> · <a href="cards.zip">카드 5장</a></noscript>
+<section id="art" aria-label="포스터와 배너, 릴스 표지" hidden>
+<div class="prints">
+<figure><a href="poster.png" aria-label="포스터 원본 열기"><img src="poster.jpg" width="960" height="1200" loading="lazy" alt="화학·물리 대회 준비 체크리스트 포스터"></a>
+<figcaption><a href="poster.png" download>포스터 저장 ↓</a></figcaption></figure>
+<figure><a href="banner.png" aria-label="웹 배너 원본 열기"><img src="wide.jpg" width="1280" height="720" loading="lazy" alt="기출 35회분과 예상 모의고사 16회 웹 배너"></a>
+<figcaption><a href="banner.png" download>웹 배너 저장 ↓</a></figcaption></figure>
+<figure><a href="cover.png" aria-label="릴스 표지 원본 열기"><img src="cover.jpg" width="720" height="1280" loading="lazy" alt="화학대회와 물리대회 릴스 표지"></a>
+<figcaption><a href="cover.png" download>릴스 표지 저장 ↓</a></figcaption></figure>
+</div>
+<div class="files"><a href="caption.txt">게시글 문안</a><a href="https://github.com/docssam1/anssaem-science-film/releases/download/media-1/science.zip">홍보물 전체 저장 ↓</a></div>
+</section>
+<noscript><a href="reel.mp4">릴스</a> · <a href="portrait.mp4">41초 세로</a> · <a href="wide.mp4">41초 가로</a> · <a href="cards.zip">카드 5장</a></noscript>
 </main>
 <footer>
 <div><a href="https://docssam1.github.io/anssaem-chemistry/">화학 일반·심화 ↗</a><a href="https://docssam1.github.io/anssaem-physics-beginner/">물리 초급 ↗</a><a href="https://docssam1.github.io/anssaem-physics-intermediate/">물리 중급 ↗</a></div>
 </footer>
 <div id="toast" role="status"></div>
-<script src="viewer.js"></script>
+<script src="viewer.js?v=25"></script>
 </body></html>
