@@ -12,7 +12,7 @@ function markCard(n){
   el('count').textContent=n+' / 5';
   el('prev').disabled=n<=1;
   el('next').disabled=n>=5;
-  el('single').href='cards/'+n+'.png';
+  el('single').href='cards/'+n+'.png?v=26';
 }
 function jump(n,animate=true){
   const step=Math.max(1,Math.min(5,n))-1;
@@ -31,9 +31,9 @@ function changeVideo(next){
   if(key===next)return;
   key=next;
   video.pause();video.controls=false;play.hidden=false;
-  const url=key+'.mp4';
+  const url=key+'.mp4?v=26';
   el('stage').classList.toggle('wide',key==='wide');
-  video.poster=key==='wide'?'wide.jpg':'cover.jpg';
+  video.poster=key==='wide'?'wide.jpg?v=26':'cover.jpg?v=26';
   video.src=url;
   video.querySelector('track').src=key==='reel'?'quick.vtt':'long.vtt';
   el('direct').href=url;

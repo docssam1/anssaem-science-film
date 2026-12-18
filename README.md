@@ -4,6 +4,8 @@
 
 [![화학대회 일반·심화와 물리대회 초급·중급](wide.jpg)](https://docssam1.github.io/anssaem-science-film/)
 
+화학 기출은 총 23회분, 물리 기출은 초급·중급 각각 6회분입니다. **적중 예상 모의고사는 화학 일반·심화, 물리 초급·중급에 각각 4회씩** 제공합니다.
+
 ### 소개 영상
 
 - [15초 릴스](https://docssam1.github.io/anssaem-science-film/reel.mp4)
@@ -12,7 +14,7 @@
 
 ### 홍보 자료
 
-[포스터](poster.png) · [웹 배너](banner.png) · [릴스 표지](cover.png) · [게시글 문안](caption.txt) · [전체 ZIP](https://github.com/docssam1/anssaem-science-film/releases/download/media-1/science.zip)
+[포스터](poster.png) · [웹 배너](banner.png) · [릴스 표지](cover.png) · [게시글 문안](caption.txt) · [전체 ZIP](https://github.com/docssam1/anssaem-science-film/releases/download/media-2/science.zip)
 
 ### 대회별 학습
 
